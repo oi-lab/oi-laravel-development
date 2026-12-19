@@ -4,6 +4,16 @@ All notable changes to `oi-laravel-development` will be documented in this file.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-19
+
+### Changed
+- Supports `laravel/ai` up to 0.11 (`^0.8|^0.9|^0.10|^0.11`). Every `laravel/ai`
+  release up to 0.11.2 carries the advisory PKSA-q4kk-fdbg-szk2 (remote attachment
+  downloads have no size limit), which Composer blocks: holding `^0.8` forced host
+  applications back to an older version of this package.
+
+## [Previous]
+
 ### Added
 - Initial release
 - `dev:clear-log` command to clear Laravel log files
